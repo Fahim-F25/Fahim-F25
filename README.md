@@ -1,144 +1,88 @@
+<h1 align="center">Hi, I'm Fahim 👋</h1>
+<h3 align="center">Aspiring AI/ML Engineer · CSE Student · Competitive Programmer</h3>
 
-
-<!--
-**Fahim-F25/Fahim-F25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-# Hi, I'm Fahim! 👋
-
-### Aspiring AI/ML Engineer | CSE Student | Problem Solver
-
-I'm **Md. Abdul Goffar Fahim**, a 4th-year Computer Science and Engineering student at **Southeast University, Bangladesh**.
-
-I'm passionate about programming, Artificial Intelligence, Machine Learning, and solving real-world problems through technology.
-
-Currently, I'm focused on strengthening my foundations in **Data Structures & Algorithms, Machine Learning, and Data Science** while building practical projects and continuously improving my technical skills.
-
-My ultimate goal is to become a skilled **AI/ML Engineer** and contribute to impactful technological innovations.
+<p align="center">
+  <a href="https://leetcode.com/u/kappaf25/"><img src="https://img.shields.io/badge/LeetCode-kappaf25-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="https://codeforces.com/profile/Kappa_F25"><img src="https://img.shields.io/badge/Codeforces-Kappa__F25-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://www.facebook.com/kappaf25"><img src="https://img.shields.io/badge/Facebook-kappaf25-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="mailto:kappa2k2i@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 CSE Undergraduate at Southeast University, Bangladesh.
-- 🤖 Aspiring AI/ML Engineer.
-- 💻 Practicing Data Structures & Algorithms using C++.
-- 🧠 Exploring Machine Learning, Data Science, and Artificial Intelligence.
-- 📊 Learning data analysis, visualization, and predictive modeling.
-- 🔬 Interested in research-oriented projects and real-world ML applications.
-- 🌱 Believe in continuous learning and consistent improvement.
-- 📍 Based in Bangladesh.
+I'm **Md. Abdul Goffar Fahim**, a 4th-year Computer Science & Engineering student at **Southeast University, Bangladesh**.
 
----
+I'm building my path toward becoming an **AI/ML Engineer**, with a focus on data-driven, real-world problems such as environmental and medical applications of machine learning.
 
-## 🛠️ Tech Stack & Tools
-
-### Programming Languages
-
-C++
-
-Python
-
-JavaScript
-
-Java
-
-MySQL
-
-
-### Web Development
-
-HTML
-
-CSS
-
-JavaScript
-
-
-### AI / Machine Learning & Data Science
-
-
-NumPy
-
-Pandas
-
-Matplotlib
-
-Seaborn
-
-Scikit-learn
-
-EDA
-
-
-
-
-
-### Tools & Platforms
-
-
-
-Git & GitHub
-
-VS Code
-
-Jupyter Notebook
-
+- 🎓 CSE undergraduate, Southeast University
+- 🤖 Learning Machine Learning, Data Science and Python for AI
+- 💻 Practicing Data Structures & Algorithms in C++ (LeetCode, Codeforces)
+- 🔬 Interested in research-oriented ML projects
+- 📍 Dhaka, Bangladesh
 
 ---
 
-## 🎯 What I'm Currently Working On
+## Tech Stack
 
-- Strengthening Data Structures & Algorithms.
-- Solving programming problems on LeetCode.
-- Improving AI/ML with Python skills.
-- Building a strong foundation in Machine Learning.
-- Developing practical AI/ML projects.
-- Exploring research opportunities in AI and Data Science.
+**Languages**
 
----
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-## 🔬 Projects & Research Interests
+**AI / ML & Data Science**
 
-I'm particularly interested in developing solutions in the following areas:
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-- 🌍 **Urban Heat Island (UHI) Prediction** — Applying machine learning techniques to understand and predict urban temperature patterns.
-- 🛰️ **Land Surface Temperature (LST) Analysis** — Exploring remote sensing data and machine learning for environmental analysis.
-- 🧬 **Cancer Image Classification** — Exploring image processing and machine learning techniques for medical image analysis.
-- 📊 **Data Mining & Predictive Modeling** — Extracting meaningful insights from data using statistical and machine learning approaches.
+**Tools**
 
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Fahim-F25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Fahim-F25\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Fahim-F25&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Fahim-F25\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Fahim-F25&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Fahim-F25\&theme=tokyonight\&hide_border=true)" width="65%" /> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Fahim-F25&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Fahim-F25\&label=Profile%20Views\&color=blueviolet\&style=flat)" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ---
 
-## 🤝 Connect With Me
+## What I'm Working On
 
-\<p align="left">   \<a href="[https://github.com/Fahim-F25](https://github.com/Fahim-F25)">     \<img src="[https://img.shields.io/badge/GitHub-Fahim--F25-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Fahim--F25-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:kappa2k2i\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+- Strengthening Data Structures & Algorithms in C++
+- Learning core ML algorithms and implementing them in Python
+- Practicing exploratory data analysis (EDA) and predictive modeling
+- Preparing for my first end-to-end ML project
 
 ---
 
-## 💡 My Philosophy
+## Repositories
 
-> "Consistency is more important than perfection. Keep learning, keep building, and keep growing."
+| Repository | What's inside |
+|---|---|
+| [AI-ML](https://github.com/Fahim-F25/AI-ML) | Machine learning notebooks and experiments |
+| [Logistic-Regression](https://github.com/Fahim-F25/Logistic-Regression) | Logistic regression implementation in Python |
+| [Code-With-CPP](https://github.com/Fahim-F25/Code-With-CPP) | C++ solutions and practice problems |
+| [Code-With-Python](https://github.com/Fahim-F25/Code-With-Python) | Python practice and exercises |
+| [Competitive-Programming](https://github.com/Fahim-F25/Competitive-Programming) | Competitive programming solutions |
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories, share ideas, and connect with me.
+---
 
+## Research Interests
+
+- 🌍 Urban Heat Island (UHI) prediction with machine learning
+- 🛰️ Land Surface Temperature (LST) analysis using remote sensing data
+- 🧬 Cancer image classification and medical image analysis
+- 📊 Data mining and predictive modeling
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Fahim-F25&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahim-F25&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center"><i>"Consistency is more important than perfection. Keep learning, keep building, keep growing."</i></p>
