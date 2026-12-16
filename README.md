@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Fahim 👋</h1>
-<h3 align="center">Aspiring AI/ML Engineer · CSE Student · Competitive Programmer</h3>
+<h3 align="center">Aspiring AI/ML Engineer · CSE Student(4th year) · Competitive Programmer</h3>
 
 <p align="center">
   <a href="https://leetcode.com/u/kappaf25/"><img src="https://img.shields.io/badge/LeetCode-kappaf25-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
